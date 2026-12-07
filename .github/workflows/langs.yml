@@ -21,7 +21,7 @@ jobs:
           TOKEN = os.environ.get("GH_TOKEN", "")
           REPOS = [
               "code-rag", "auto-dash", "daccord", "cioport", 
-              "plov-caravan",
+              "plov-caravan", "plov-serai",
               "concurrens-emporium", "concurrens-core", "concurrens-fornax",
               "concurrens-operor", "concurrens-reservare", "concurrens-tabula",
               "concurrens-alba", "concurrens-machina",
@@ -29,12 +29,15 @@ jobs:
               "cocotte-salle", "cocotte-cuisine", "cocotte-fourneau", "cocotte-carte",
               "fdcom", "pixie-space", "pixie-particle", "pixie-platform", "pixie-hologram",
               "pixie-gravity", "pixie-generation", "pixie-drive", "pixie-scope", 
-              "pixie-constellation", "pixie-goldilocks",
+              "pixie-constellation", "pixie-goldilocks", "pixie-boson",
               "doppelcity-build", "doppelcity-explore", "doppelcity-pack", "doppelcity-model", 
-              "dracoinn-codex", "dracoinn-loom", "dracoinn-tapestry", "dracoinn-hearth", "dracoinn-strand",
+              "dracoinn-codex", "dracoinn-loom", "dracoinn-tapestry", "dracoinn-hearth", 
+              "dracoinn-spindle", "dracoinn-knot", "dracoinn-thread",
+              "dracoinn-strand", "dracoinn-weave",
               "multicit-globe", "multicit-flight", "multicit-plan", "multicit-trip",
               "silapis-pitaka",
-              "easterlies-trade", "easterlies-belt"
+              "easterlies-trade", "easterlies-belt",
+              "stackistiq-taxonom"
               # === ADD PRIVATE REPO NAME(S) HERE, e.g. "my-private-repo" ===
           ]
           headers = {"Accept": "application/vnd.github+json", "User-Agent": "langs-workflow"}
